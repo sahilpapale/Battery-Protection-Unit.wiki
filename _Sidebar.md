@@ -1,7 +1,7 @@
 # Battery Protection Unit
 
 - [Home](Home)
-- [Overview](Overview)
+- [Literature survey](Literature survey)
 - [System Architecture](System-Architecture)
 - [Circuit Design](Circuit-Design)
 - [Simulation Results](Results)
